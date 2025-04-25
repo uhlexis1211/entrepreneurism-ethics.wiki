@@ -20,6 +20,8 @@ How can BreatheSafe optimize the accuracy of its IoT sensor data while minimizin
 
 How can BreatheSafe maximize user engagement while maintaining ethical data practices?
 
+[1.C. OKR's]
+
 2: Cultural Policy:
 
 2.A. Core Values: At BreatheSafe Technologies we aim to be recognized as a company that prioritizes human well-being over profit. We will innovate the healthcare industry while upholding ethical and moral values, while fostering trust through transparency. We will place our users health and privacy at the forefront of every decision. Our wearable devices will be built with HIPAA-compliant encryption to ensure health data is never monetized or shared without explicit consent. We will strive to earn and maintain the trust of asthma patients, caregivers, and healthcare providers. Another one of our core values is creating technologies that can be used by all people, regardless of their socioeconomic status, age, or technical literacy. The application will be multilingual to overcome language barriers, and also have voice and video-guided tutorials for those less tech-savvy. Furthermore, we want our stakeholders to view us as a partner, not just a vendor. This can be done by openly sharing and addressing the challenges we may face, such as sensor inaccuracy. We believe that it is very important that our stakeholders see us as more than just a company with a product, but instead as their partner in a movement to help people breathe safer.
