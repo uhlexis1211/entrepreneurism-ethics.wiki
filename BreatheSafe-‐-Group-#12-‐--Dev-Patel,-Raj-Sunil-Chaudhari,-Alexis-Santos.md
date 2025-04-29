@@ -62,7 +62,9 @@ BreatheSafe Technologies is guided by a board of visionary leaders who each have
 5. References: 
 
 [1] Causes and Triggers | NHLBI, NIH. (2024, April 17). NHLBI, NIH. https://www.nhlbi.nih.gov/health/asthma/causes#:~:text=Allergies:Asthma%20is%20usually%20 a,onset%20and%20exposure%20to%20allergens.
+
 [2] Schneble, C. O., Elger, B. S., & Shaw, D. M. (2020). Google’s Project Nightingale highlights the necessity of data science ethics review. EMBO Molecular Medicine, 12(3). https://doi.org/10.15252/emmm.202012053
+
 [3] The Code affirms an obligation of computing professionals to use their skills for the benefit of society. (n.d.). https://www.acm.org/code-of-ethics
 
 
