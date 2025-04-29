@@ -67,4 +67,9 @@ BreatheSafe Technologies is guided by a board of visionary leaders who each have
 
 [3] The Code affirms an obligation of computing professionals to use their skills for the benefit of society. (n.d.). https://www.acm.org/code-of-ethics
 
+[4] C. Aiello, “Under Armour says data breach affected about 150 million MyFitnessPal accounts,” CNBC, Mar. 29, 2018. https://www.cnbc.com/2018/03/29/under-armour- stock-falls-after-company-admits-data-breach.html
+
+[5] “Frasco v. Flo Health Inc. | Ongoing | Labaton Keller Sucharow,” Labaton.com, 2024.
+https://www.labaton.com/cases/frasco-v-flo-health-inc
+
 
