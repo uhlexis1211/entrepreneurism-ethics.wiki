@@ -57,6 +57,8 @@ Together, these core ethics ensure BreatheSafe Technologies remains responsible,
 3.B. Board:
 BreatheSafe Technologies is guided by a board of visionary leaders who each have expertise in their respective fields. We would work with Dr. Timnit Gebru who is renowned for calling out bias in AI well before it became mainstream. She would ensure our pollution sensors don’t ignore the neighborhoods that are hit hardest by low quality air. We are confident in her ability to do so because she’s spent years fighting tech that overlooks marginalized communities. Bruce Schneier, the cybersecurity expert who’s been beating hackers at their game since dial-up phones will work closely with us to lock down our devices so tightly that even the sneakiest and most advanced cybercriminals would fail to steal our users' valuable information. Global health powerhouse Dr. Vanessa Kerry would push cities to clean up their air quality when our devices point it out to the mainstream. She is a well-known American physician, public health expert, and advocate for improving the wellbeing of all people who was appointed to the World Health Organization as a Director-General. Together, they are like Marvel’s Avengers when it comes to ethical tech. We chose to work with them because they will make sure BreatheSafe’s technology is not just another gadget, but will turn data into real-world change for communities suffering from pollution.
 
-4. Youtube presentation link:
+4. Youtube presentation link: https://www.youtube.com/watch?v=prfXmj7Fzds
 
-5. References:
+5. References: 
+
+
